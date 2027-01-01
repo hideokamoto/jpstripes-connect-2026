@@ -2,6 +2,12 @@
   "name": "jpstripes-connect-2026",
   "main": "./src/index.tsx",
   "compatibility_date": "2026-07-01",
+  // connect2026.jpstripes.com はダッシュボード管理のカスタムドメインだけで配信し、
+  // ゾーン側の制御を通らない標準 workers.dev URL は閉じる。
+  "workers_dev": false,
+  // README記載の wrangler versions upload / PR preview 用URLは残す。
+  // Version URL は公開URLなので、公開プレビューを許容する運用でのみ有効にする。
+  "preview_urls": true,
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
